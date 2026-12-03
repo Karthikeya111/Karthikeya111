@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Karthikeya Maringanti, Generative AI Engineer</title>
+<desc id="d">Animated diagram: incoming tickets pass through an LLM router to the SAP Basis, Network and Infrastructure teams.</desc>
+<style>
+.in{animation:up .7s ease-out both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.flow{stroke-dasharray:3 9;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.halo{animation:glow 2s ease-in-out infinite}@keyframes glow{50%{opacity:.12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
+</style>
+<rect width="1200" height="420" rx="20" fill="#10182B"/>
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<text class="in" x="64" y="112" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="20" fill="#FF8464">Generative AI Engineer</text>
+<text class="in d1" x="60" y="186" font-size="66" font-weight="700" fill="#F6F0E4" letter-spacing="-1.5">Karthikeya</text>
+<text class="in d1" x="60" y="256" font-size="66" font-weight="700" fill="#F6F0E4" letter-spacing="-1.5">Maringanti</text>
+<text class="in d2" x="64" y="312" font-size="23" fill="#A9B6CE">LLM applications, agents and RAG</text>
+<text class="in d2" x="64" y="344" font-size="23" fill="#A9B6CE">that run in production.</text>
+</g>
+<g fill="none" stroke-width="2.5">
+<path d="M664 210 H 748" stroke="#31415F"/><path class="flow" d="M664 210 H 748" stroke="#F6F0E4"/>
+<path d="M884 210 C 950 210 950 100 1012 100" stroke="#31415F"/><path class="flow" d="M884 210 C 950 210 950 100 1012 100" stroke="#FF8464"/>
+<path d="M884 210 L 1012 210" stroke="#31415F"/><path class="flow" d="M884 210 L 1012 210" stroke="#7CC4FF"/>
+<path d="M884 210 C 950 210 950 320 1012 320" stroke="#31415F"/><path class="flow" d="M884 210 C 950 210 950 320 1012 320" stroke="#8FE3B5"/>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17">
+<g fill="#18233C" stroke="#31415F" stroke-width="1.5"><rect x="556" y="170" width="108" height="80" rx="12"/><rect x="548" y="178" width="108" height="80" rx="12"/></g>
+<text x="602" y="225" text-anchor="middle" fill="#F6F0E4">tickets</text>
+<circle class="halo" cx="816" cy="210" r="84" fill="#FF8464" opacity=".26"/>
+<circle cx="816" cy="210" r="68" fill="#FF8464"/>
+<text x="816" y="206" text-anchor="middle" fill="#10182B" font-size="23" font-weight="700">LLM</text>
+<text x="816" y="230" text-anchor="middle" fill="#10182B" font-size="17">router</text>
+<rect x="1012" y="72" width="160" height="56" rx="12" fill="#18233C" stroke="#FF8464" stroke-width="1.5"/><text x="1092" y="106" text-anchor="middle" fill="#F6F0E4" font-size="16">SAP Basis</text>
+<rect x="1012" y="182" width="160" height="56" rx="12" fill="#18233C" stroke="#7CC4FF" stroke-width="1.5"/><text x="1092" y="216" text-anchor="middle" fill="#F6F0E4" font-size="16">Network</text>
+<rect x="1012" y="292" width="160" height="56" rx="12" fill="#18233C" stroke="#8FE3B5" stroke-width="1.5"/><text x="1092" y="326" text-anchor="middle" fill="#F6F0E4" font-size="16">Infrastructure</text>
+</g>
+<g class="pulse"><circle r="7" fill="#F6F0E4" opacity="0"><animateMotion dur="3.6s" begin="0.0s" repeatCount="indefinite" path="M664 210 H 748" keyPoints="0;1;1" keyTimes="0;.28;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="0.0s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.27;.28;1"/></circle>
+<circle r="7" fill="#FF8464" opacity="0"><animateMotion dur="3.6s" begin="0.0s" repeatCount="indefinite" path="M884 210 C 950 210 950 100 1012 100" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="0.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.39;.4;.74;.75;1"/></circle></g>
+<g class="pulse"><circle r="7" fill="#F6F0E4" opacity="0"><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M664 210 H 748" keyPoints="0;1;1" keyTimes="0;.28;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="1.2s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.27;.28;1"/></circle>
+<circle r="7" fill="#7CC4FF" opacity="0"><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M884 210 L 1012 210" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="1.2s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.39;.4;.74;.75;1"/></circle></g>
+<g class="pulse"><circle r="7" fill="#F6F0E4" opacity="0"><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M664 210 H 748" keyPoints="0;1;1" keyTimes="0;.28;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="2.4s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.27;.28;1"/></circle>
+<circle r="7" fill="#8FE3B5" opacity="0"><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M884 210 C 950 210 950 320 1012 320" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" begin="2.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.39;.4;.74;.75;1"/></circle></g>
+</svg>
