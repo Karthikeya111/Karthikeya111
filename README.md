@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/karthikeya-maringanti-4623861b9"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:karthikeyamaringantikarthik@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://heroic-lamington-e89861.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://spontaneous-sorbet-b5c4f5.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   Hyderabad, India
 </p>
 
@@ -13,7 +13,16 @@ That diagram is a real system. At Cloud4C I built an LLM router that reads every
 |:---:|:---:|:---:|:---:|
 | tickets routed a day | less manual triage | compliance sync time | records processed |
 
-## Things I've built
+## At work
+
+The code is private, so here is the idea behind two of the systems I build. The assistant is in progress for a large automotive client.
+
+<p>
+  <img src="assets/work-patching.svg" width="49%" alt="OS Patching Automation: patches 20+ SAP servers in parallel, from alert suppression to final checks. Python, Flask, React, WebSockets.">
+  <img src="assets/work-infra-assistant.svg" width="49%" alt="Infrastructure AI Assistant: ask about a large IT estate in plain words and get live charts, tables and reports. AI agents, tool calling, Flask.">
+</p>
+
+## Open-source projects
 
 <p>
   <a href="https://github.com/Karthikeya111/Vigour"><img src="assets/travel-planner.svg" width="49%" alt="AI Travel Planner: two agents research and plan a trip, then wait for a human before finalizing. LangGraph, FastAPI, Gemini."></a>
