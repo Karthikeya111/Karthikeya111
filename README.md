@@ -22,7 +22,7 @@ That diagram is a real system. At Cloud4C I built an LLM router that reads every
 
 ## What I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **LLMs and agents** | LangChain, LangGraph, RAG, tool calling, prompt engineering, Gemini, OpenAI, Ollama |
 | **Retrieval and ML** | ChromaDB, FAISS, Hugging Face, PyTorch, TensorFlow, scikit-learn |
